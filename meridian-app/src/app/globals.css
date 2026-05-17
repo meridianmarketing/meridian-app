@@ -1,0 +1,25 @@
+:root {
+  --bg: #14110e;
+  --panel: #1b1712;
+  --panel2: #221d16;
+  --line: rgba(244, 239, 230, 0.10);
+  --text: #f4efe6;
+  --muted: #a39a89;
+  --faint: #6f6757;
+  --accent: #c8ff4d;
+  --clay: #e8744f;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--bg); color: var(--text); font-family: "Hanken Grotesk", sans-serif; }
+::selection { background: var(--accent); color: #14110e; }
+.mono { font-family: "JetBrains Mono", monospace; }
+.disp { font-family: "Fraunces", serif; }
+button { cursor: pointer; border: none; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+a { color: inherit; }
+.fade { animation: fade 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.lift { transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease; }
+.lift:hover { transform: translateY(-2px); }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
